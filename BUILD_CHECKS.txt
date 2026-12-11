@@ -1,0 +1,26 @@
+BUILD VERIFICATION REPORT — GMAIL API OAUTH BUILD
+
+Passed:
+- Python syntax compilation: python -m py_compile app.py
+- Automated unittest suite: 12 tests passed.
+- Email format validation helper tests.
+- Public/authenticated navigation tests.
+- Redirect priority and browser URL page restoration helper tests.
+- Navigation callback wiring check.
+- Semantic Qdrant search implementation check.
+- Demo OTP disclosure removed.
+- Registration remains fail-closed if email delivery fails; no pending account is created until Gmail API accepts the message.
+- SMTP/App Password implementation removed from app.py.
+- Gmail API OAuth flow, gmail.send scope, token refresh/save, and Gmail API send implementation present.
+- OAuth client and token files excluded through .gitignore.
+- Groq, FastEmbed, Qdrant, diagnosis, contact, profile and password functions retained.
+
+Not performed in this build environment:
+- Live Google Cloud OAuth consent and localhost callback.
+- Live Gmail API message delivery.
+- Live Streamlit browser/UI test.
+- Live Groq model inference.
+- Live Qdrant Cloud test.
+- First-run FastEmbed model download.
+
+Live tests require the user's Google Cloud OAuth Desktop client JSON, Gmail consent, network, API credentials and local browser. Static tests do not prove that Google authorization or message delivery has succeeded. The project is configured for local VS Code execution; public hosting requires a web OAuth redirect flow and secure token storage.

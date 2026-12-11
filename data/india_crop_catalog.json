@@ -1,0 +1,134 @@
+{
+  "catalogue_name": "Krishi-Vision India Crop Coverage Starter Catalogue",
+  "catalogue_status": "discovery_catalogue_not_a_verified_diagnosis_or_treatment_database",
+  "coverage_note": "Crop names are an initial Indian crop discovery catalogue compiled from publicly described ICAR-NPSS/ICAR resources. Inclusion does not mean every crop-disease pair has a verified knowledge record in this project.",
+  "source_name": "ICAR-National Research Institute for Integrated Pest Management (NPSS online databases and crop information)",
+  "source_url": "https://nriipm.res.in/OnlineDatabases.aspx",
+  "additional_source_url": "https://icar.gov.in/en/technologies-and-knowledge-resources",
+  "crops": [
+    {
+      "name": "Apple",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Banana",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Bitter gourd",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Black gram",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Bottle gourd",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Brinjal",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Cabbage",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Cashew nut",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Cauliflower",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Chilli",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Cotton",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Cucumber",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Ginger",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Grapes",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Kinnow",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Maize",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Mango",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Moong bean",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Okra",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Onion",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Orange",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Papaya",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Pigeon pea",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Pomegranate",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Potato",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Rice",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Sapota",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Sugarcane",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Soybean",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Tomato",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    },
+    {
+      "name": "Wheat",
+      "knowledge_records_available": "check agricultural_knowledge.json; do not infer coverage from catalogue membership"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "crop": "Example crop",
+      "condition": "Example disease / pest / deficiency / disorder",
+      "condition_type": "disease",
+      "symptoms": "Describe source-supported symptoms; distinguish observed vs inferred evidence.",
+      "cause": "Verified causal agent or mechanism; use not established if source does not establish it.",
+      "organic_remedy": "Source-backed cultural/biological/IPM practices.",
+      "chemical_remedy": "Source-backed information only; include current-registration/label caveat. Use explicit no-recommendation text if source is silent.",
+      "source": "Institution and publication title",
+      "source_url": "https://example.org/source",
+      "additional_source_url": "",
+      "dataset_label": "",
+      "region": "India",
+      "state": "All India or state name",
+      "language": "English",
+      "verification_status": "verified_source_record",
+      "reviewed_by": "",
+      "review_date": "YYYY-MM-DD",
+      "source_published_date": "",
+      "notes": ""
+    }
+  ]
+}

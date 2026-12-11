@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "taxonomy_name": "Krishi-Vision Crop Health Taxonomy",
+  "description": "Starter taxonomy preserving the original nine evaluated disease classes. It is not an exhaustive crop or condition catalogue. Open-world vision predictions are allowed; verified RAG advice requires an exact knowledge record.",
+  "condition_types": [
+    "disease",
+    "pest",
+    "nutrient_deficiency",
+    "abiotic_disorder"
+  ],
+  "crops": [
+    {
+      "crop_id": "tomato",
+      "name": "Tomato",
+      "scientific_name": "Solanum lycopersicum",
+      "aliases": [
+        "tomato",
+        "tomatoes"
+      ],
+      "conditions": [
+        {
+          "condition_id": "tomato_early_blight",
+          "name": "Early Blight",
+          "type": "disease",
+          "category": "fungal",
+          "aliases": [
+            "Alternaria solani"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        },
+        {
+          "condition_id": "tomato_late_blight",
+          "name": "Late Blight",
+          "type": "disease",
+          "category": "oomycete",
+          "aliases": [
+            "Phytophthora infestans"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        },
+        {
+          "condition_id": "tomato_bacterial_spot",
+          "name": "Bacterial Spot",
+          "type": "disease",
+          "category": "bacterial",
+          "aliases": [
+            "Bacterial Leaf Spot",
+            "Xanthomonas"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        },
+        {
+          "condition_id": "tomato_septoria_leaf_spot",
+          "name": "Septoria Leaf Spot",
+          "type": "disease",
+          "category": "fungal",
+          "aliases": [
+            "Septoria lycopersici"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        },
+        {
+          "condition_id": "tomato_yellow_leaf_curl_virus",
+          "name": "Tomato Yellow Leaf Curl Virus",
+          "type": "disease",
+          "category": "viral",
+          "aliases": [
+            "Yellow Leaf Curl Virus",
+            "Tomato Leaf Curl Virus",
+            "TYLCV"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        }
+      ]
+    },
+    {
+      "crop_id": "maize",
+      "name": "Maize",
+      "scientific_name": "Zea mays",
+      "aliases": [
+        "maize",
+        "corn"
+      ],
+      "conditions": [
+        {
+          "condition_id": "maize_common_rust",
+          "name": "Common Rust",
+          "type": "disease",
+          "category": "fungal",
+          "aliases": [
+            "Puccinia sorghi"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        },
+        {
+          "condition_id": "maize_northern_leaf_blight",
+          "name": "Northern Leaf Blight",
+          "type": "disease",
+          "category": "fungal",
+          "aliases": [
+            "Northern Corn Leaf Blight",
+            "Exserohilum turcicum",
+            "Helminthosporium turcicum"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        }
+      ]
+    },
+    {
+      "crop_id": "potato",
+      "name": "Potato",
+      "scientific_name": "Solanum tuberosum",
+      "aliases": [
+        "potato",
+        "potatoes"
+      ],
+      "conditions": [
+        {
+          "condition_id": "potato_early_blight",
+          "name": "Early Blight",
+          "type": "disease",
+          "category": "fungal",
+          "aliases": [
+            "Alternaria solani"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        },
+        {
+          "condition_id": "potato_late_blight",
+          "name": "Late Blight",
+          "type": "disease",
+          "category": "oomycete",
+          "aliases": [
+            "Phytophthora infestans"
+          ],
+          "baseline_supported": true,
+          "knowledge_record_required": true
+        }
+      ]
+    }
+  ]
+}
